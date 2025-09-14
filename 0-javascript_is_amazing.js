@@ -1,2 +1,4 @@
-const myVar = 'JavaScript is amazing';
-console.log(myVar);
+const myVariable = 'JavaScript is amazing';
+console.log(myVariable);
+
+ 
